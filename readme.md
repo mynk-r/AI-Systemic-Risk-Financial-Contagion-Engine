@@ -1,4 +1,4 @@
-# AI Systemic Risk & Financial Contagion Engine
+# Systemic Market Risk & Financial Contagion Modeling
 
 A research-grade system for detecting emerging systemic financial stress in
 Indian markets (with global spillover variables), identifying the
